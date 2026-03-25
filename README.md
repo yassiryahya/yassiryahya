@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yassir Yahya
 
-<!--
-**yassiryahya/yassiryahya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Yassir Yahya is an independent consultant based in Kuala Lumpur, Malaysia, working under Unsurmeta Media. He provides digital consulting for founders, CEOs, and senior decision-makers at growing businesses across Malaysia, Australia, the US, and Zimbabwe.
 
-Here are some ideas to get you started:
+With nearly two decades of cross-disciplinary experience in product management, UX design, technical SEO, and digital strategy, Yassir has held leadership roles at HelloGold (fintech), 11street (e-commerce), and PETRONAS ICT (enterprise). His digital consulting covers strategy, execution, and enablement across industries including e-commerce, fintech, enterprise, and government agencies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Today, Yassir works on a retained basis, embedded directly with the teams he serves.
+
+## Connect
+
+- 🌐 [yassiryahya.com](https://yassiryahya.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/yassiryahya)
+- 🐦 [X](https://x.com/yassiryahya)
