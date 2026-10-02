@@ -1,13 +1,11 @@
 # Yassir Yahya
 
-Yassir Yahya is an independent consultant based in Kuala Lumpur, Malaysia, working under Unsurmeta Media. He provides digital consulting for founders, CEOs, and senior decision-makers at growing businesses across Malaysia, Australia, the US, and Zimbabwe.
+Yassir Yahya is an independent digital consultant in Kuala Lumpur, Malaysia, and the founder of Unsurmeta Media. He works with founders, CEOs, and senior teams at growing businesses in Malaysia and abroad, such as Australia and the United States. His work spans digital strategy, product management, user experience design, technical SEO and AI search, front-end development, web design, and AI automation.
 
-With nearly two decades of cross-disciplinary experience in product management, UX design, technical SEO, and digital strategy, Yassir has held leadership roles at HelloGold (fintech), 11street (e-commerce), and PETRONAS ICT (enterprise). His digital consulting covers strategy, execution, and enablement across industries including e-commerce, fintech, enterprise, and government agencies.
-
-Today, Yassir works on a retained basis, embedded directly with the teams he serves.
+Yassir has worked in digital since 2007. He was a senior user interface consultant at IVIS Group, a senior web designer at PETRONAS ICT, the UI/UX architect at 11street, and the product lead at HelloGold, a regulated financial technology company. Since 2023 he has worked as an independent digital consultant through Unsurmeta Media. He offers one service, Digital Consulting, and runs each engagement with the Scaffold Method. Its three stages are Diagnose, Fix, and Structure.
 
 ## Connect
 
-- 🌐 [yassiryahya.com](https://yassiryahya.com)
+- 🌐 [About Yassir Yahya](https://yassiryahya.com/about/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/yassiryahya)
 - 🐦 [X](https://x.com/yassiryahya)
